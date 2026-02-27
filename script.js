@@ -32,3 +32,4 @@ btnIgual.addEventListener("click", () => {
         pantalla.value = "Error";
     }
 });
+
