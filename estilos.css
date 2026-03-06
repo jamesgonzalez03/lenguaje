@@ -62,7 +62,7 @@ button:active{
     transform: scale(0.95);
 }
 
-/* Botón igual verde */
+/* Botón igual */
 .igual{
     background:#22c55e;
     color:white;
@@ -83,3 +83,12 @@ button:active{
     background:#dc2626;
 }
 
+/* Botón borrar uno */
+.borrar{
+    background:#f59e0b;
+    color:white;
+}
+
+.borrar:hover{
+    background:#d97706;
+}
